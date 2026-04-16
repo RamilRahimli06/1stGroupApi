@@ -1,0 +1,18 @@
+[
+  {
+    "ContainingType": "AuthApi.Controllers.ContactController",
+    "Method": "SendMail",
+    "RelativePath": "api/Contact/send",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "model",
+        "Type": "AuthApi.Models.ContactFormDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]
